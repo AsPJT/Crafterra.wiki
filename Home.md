@@ -1,6 +1,6 @@
 （作成：2022年01月25日，更新：2022年01月25日）
 
-Welcome to the CrafterraProterozoic wiki!
+Welcome to the Crafterra wiki!
 
 # Crafterra とは？
 
