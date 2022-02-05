@@ -2,6 +2,8 @@
 
 Welcome to the Crafterra wiki!
 
+The English version is in preparation.
+
 # Crafterra とは？
 
 - Craft (手工業) + Terrain (地形) の機能を保持するライブラリ（サンプルゲーム付き）。
