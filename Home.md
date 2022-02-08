@@ -6,7 +6,7 @@ The English version is in preparation.
 
 # Crafterra とは？
 
-- Craft (手工業) + Terrain (地形) の機能を保持するライブラリ（サンプルゲーム付き）。
+- Craft (クラフト) + Terrain (地形) の機能を保持するライブラリ（サンプルゲーム付き）。
 - サンプルゲームはC++ GUIライブラリで動くように試作。後にUnreal Engineへ移植予定。
 - C++14以降をサポート（C++11でも動くように極力サポート）
 - UE C++にはまだ未対応。動く保証は無い（動くかもしれないレベル）。
