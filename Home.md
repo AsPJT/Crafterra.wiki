@@ -11,4 +11,4 @@ The English version is in preparation.
 - C++14以降をサポート（C++11でも動くように極力サポート）
 - UE C++にはまだ未対応。動く保証は無い（動くかもしれないレベル）。
 
-![Screenshot](https://github.com/AsPJT/Crafterra/blob/master/image/Screenshot/Crafterra%20v5.0.0.1.X/Crafterra%20v5.0.0.1.5%202022_01_31.png)
+![Screenshot](https://raw.githubusercontent.com/AsPJT/AsPJT/master/Picture/crafterra.png)
