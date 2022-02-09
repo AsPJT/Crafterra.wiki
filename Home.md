@@ -1,8 +1,6 @@
 （作成：2022年01月25日，更新：2022年02月09日）
 
-Welcome to the Crafterra wiki!
-
-The English version is in preparation.
+Welcome to the Crafterra wiki ! The English version is in preparation.
 
 # Crafterra とは？
 
