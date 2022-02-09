@@ -9,6 +9,7 @@
 
 ## アクタ🚢
 
+- [黒板：アクタ機能🚢](https://github.com/AsPJT/Crafterra/projects/2)
 - [[仕様：アクタ]]
 - [[仕様：アクタ形態]]
 - [[仕様：判定]]
@@ -21,8 +22,8 @@
 
 ## 地形⛰️
 
-- [白板：地形生成⛰️](https://github.com/AsPJT/Crafterra/projects/1)
-- [白板：地形タイル🌼](https://github.com/AsPJT/Crafterra/projects/5)
+- [黒板：地形生成⛰️](https://github.com/AsPJT/Crafterra/projects/1)
+- [黒板：地形タイル🌼](https://github.com/AsPJT/Crafterra/projects/5)
 - [[仕様：地形]]
 - [[仕様：地形生成]]
 - [[仕様：地形オブジェクト]]
