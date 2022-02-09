@@ -21,9 +21,10 @@
 - [[仕様：クラフト]]
 
 ## 地形⛰️
-
+### タスク管理
 - [黒板：地形生成⛰️](https://github.com/AsPJT/Crafterra/projects/1)
 - [黒板：地形タイル🌼](https://github.com/AsPJT/Crafterra/projects/5)
+### 仕様書
 - [[仕様：地形]]
 - [[仕様：地形生成]]
 - [[仕様：地形オブジェクト]]
