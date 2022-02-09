@@ -31,7 +31,7 @@
 - [[仕様：フィールドマップの更新]]
 ----------
 ## カメラ📷
-- [カメラ📷](https://github.com/AsPJT/Crafterra/projects/4)
+- [黒板：カメラ📷](https://github.com/AsPJT/Crafterra/projects/4)
 ----------
 # 会議 💬
 
