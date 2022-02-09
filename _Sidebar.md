@@ -15,7 +15,7 @@
 - [[仕様：判定]]
 ----------
 ## 道具🍎
-- [道具🍎](https://github.com/AsPJT/Crafterra/projects/6)
+- [黒板：道具🍎](https://github.com/AsPJT/Crafterra/projects/6)
 - [[仕様：道具]]
 - [[仕様：持ち物]]
 - [[仕様：クラフト]]
