@@ -1,4 +1,5 @@
 # 仕様 📄
+- [[Home]]
 ## 開発🖥️
 - [黒板：開発環境🖥️](https://github.com/AsPJT/Crafterra/projects/3)
 - [[仕様：開発者]]
