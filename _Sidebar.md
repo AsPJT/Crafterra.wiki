@@ -1,15 +1,19 @@
 # 仕様 📄
 
 ### 全体事項
-
+### タスク管理
+- [黒板：開発環境🖥️](https://github.com/AsPJT/Crafterra/projects/3)
+### 仕様書
 - [[仕様：開発者]]
 - [[仕様：開発者の開発環境]]
 - [[仕様：予定表]]
 - [[仕様：サポート]]
 
 ## アクタ🚢
-
+### タスク管理
 - [黒板：アクタ機能🚢](https://github.com/AsPJT/Crafterra/projects/2)
+- [黒板：アクタ行動🧠](https://github.com/AsPJT/Crafterra/projects/7)
+### 仕様書
 - [[仕様：アクタ]]
 - [[仕様：アクタ形態]]
 - [[仕様：判定]]
