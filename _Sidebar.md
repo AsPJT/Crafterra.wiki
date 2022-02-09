@@ -11,7 +11,8 @@
 - [黒板：アクタ機能🚢](https://github.com/AsPJT/Crafterra/projects/2)
 - [黒板：アクタ行動🧠](https://github.com/AsPJT/Crafterra/projects/7)
 - [[仕様：アクタ]]
-- [[仕様：アクタ形態]]
+- [[仕様：アクタの形態]]
+- [[仕様：アクタの向き]]
 - [[仕様：判定]]
 ## 道具🍎
 - [黒板：道具🍎](https://github.com/AsPJT/Crafterra/projects/6)
