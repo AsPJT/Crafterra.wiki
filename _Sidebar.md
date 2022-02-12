@@ -1,6 +1,6 @@
 # 仕様 📄
 - [[Home]]
-## 開発🖥️ (Develop)
+### 開発🖥️ (Develop)
 - [黒板：開発環境🖥️](https://github.com/AsPJT/Crafterra/projects/3)
 - [[仕様：開発者]]
 - [[仕様：開発者の開発環境]]
@@ -10,20 +10,20 @@
 - [[仕様：バージョンスクリーンショット]]
 - [[仕様：バージョン分割]]
 - [[仕様：マクロ]]
-## アクタ🚢 (Actor)
+### アクタ🚢 (Actor)
 - [黒板：アクタ機能🚢](https://github.com/AsPJT/Crafterra/projects/2)
 - [黒板：アクタ行動🧠](https://github.com/AsPJT/Crafterra/projects/7)
 - [[仕様：アクタ]]
 - [[仕様：アクタの形態]]
 - [[仕様：アクタの向き]]
 - [[仕様：判定]]
-## 道具🍎 (Item)
+### 道具🍎 (Item)
 - [黒板：道具🍎](https://github.com/AsPJT/Crafterra/projects/6)
 - [[仕様：道具]]
 - [[仕様：持ち物]]
 - [[仕様：クラフト]]
 - [[仕様：レシピ]]
-## 地形⛰️ (Terrain)
+### 地形⛰️ (Terrain)
 - [黒板：地形生成⛰️](https://github.com/AsPJT/Crafterra/projects/1)
 - [黒板：地形タイル🌼](https://github.com/AsPJT/Crafterra/projects/5)
 - [[仕様：地形]]
@@ -35,7 +35,7 @@
 - [[仕様：フィールドマップの更新]]
 - [[仕様：地形フォーマット]]
 - [[仕様：透明]]
-## カメラ📷 (Camera)
+### カメラ📷 (Camera)
 - [黒板：カメラ📷](https://github.com/AsPJT/Crafterra/projects/4)
 ----------
 # 会議 💬
