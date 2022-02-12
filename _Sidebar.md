@@ -11,10 +11,13 @@
 ## アクタ🚢 (Actor)
 - [黒板：アクタ機能🚢](https://github.com/AsPJT/Crafterra/projects/2)
 - [黒板：アクタ行動🧠](https://github.com/AsPJT/Crafterra/projects/7)
-- [[仕様：アクタ]]
-- [[仕様：アクタの形態]]
-- [[仕様：アクタの向き]]
-- [[仕様：判定]]
+
+|名称|分類|
+|:---|:---|
+|[アクタ](../仕様：アクタ)||
+|[形態](../仕様：アクタの形態)|enum|
+|[向き](../仕様：アクタの向き)|enum|
+|[判定](../仕様：判定)||
 ## 道具🍎 (Item)
 - [黒板：道具🍎](https://github.com/AsPJT/Crafterra/projects/6)
 - [[仕様：道具]]
